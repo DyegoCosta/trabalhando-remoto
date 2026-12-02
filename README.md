@@ -47,6 +47,7 @@ Dúvidas ou sugestões? Inicie ou encontre uma [discussão](https://github.com/D
 - [Ruby On Remote](https://rubyonremote.com)
 
 ### Diversos
+- [AI Gig Scout](https://aigigscout.com) - Site gratuito de vagas remotas de treinamento de IA, anotação de dados e avaliação de modelos.
 - [trampos.co](http://trampos.co/oportunidades?lc=home%20office)
 - [Worldpackers](https://www.worldpackers.com/)
 - [Freelancer](https://www.freelancer.com)
