@@ -93,6 +93,7 @@ Dúvidas ou sugestões? Inicie ou encontre uma [discussão](https://github.com/D
 - [Estudo da universidade Stanford sobre WFH](https://web.archive.org/web/20170725133932/https://people.stanford.edu/nbloom/sites/default/files/wfh.pdf)
 - [Awesome Remote Jobs](https://github.com/lukasz-madon/awesome-remote-job)
 - [Slack Trabalho Remoto (BR)](https://trabalho-remoto.slack.com) (Poste seu email [nessa discussão](https://github.com/DyegoCosta/trabalhando-remoto/discussions/128) para que outros possam te convidar para o Slack)
+- [DuoSalto: reunião semanal entre fusos horários](https://duosalto.com/tools/meeting-time?hl=pt) - Mostra a hora local em São Paulo, Manaus e outras cidades da América Latina e do Caribe para reuniões semanais de 30 minutos com um escritório em Nova York, Chicago, Los Angeles, Madri ou Londres. Grátis e sem criar conta.
 
 ### Grok Podcast
 - [Episódio 86 – Trabalho Remoto – Parte 1 de 5](https://www.grokpodcast.com.br/2013/04/02/episodio-86-trabalho-remoto-parte-1-de-4/)
